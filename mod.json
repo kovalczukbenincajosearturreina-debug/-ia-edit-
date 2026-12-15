@@ -1,22 +1,22 @@
 {
-	"geode": "4.6.0",
+	"geode": "6.1.0",
 	"gd": {
-		"win": "2.2074",
-		"android": "2.2074",
-		"mac": "2.2074",
-		"ios": "2.2074"
+		"android": "2.2091",
+		"win": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
 	},
 	"version": "v1.0.0",
-	"id": "seunome.ai-decorator",
+	"id": "José.ai-decorator",
 	"name": "AI Decorator",
-	"developer": "Seu Nome",
+	"developer": "José",
 	"description": "IA que decora o seu level sozinha, do jeito que voce pedir.",
 	"tags": ["editor", "utility"],
 	"settings": {
 		"api-key": {
 			"type": "string",
 			"name": "Chave da API (Anthropic)",
-			"description": "Sua chave da API da Anthropic (console.anthropic.com). Fica salva so no seu PC/celular.",
+			"description": "Sua chave da API da Anthropic (console.anthropic.com). Fica salva so no seu aparelho.",
 			"default": ""
 		},
 		"model": {
@@ -41,7 +41,7 @@
 		"scan-max-id": {
 			"type": "int",
 			"name": "Escanear IDs de decoracao ate",
-			"description": "A IA so recebe IDs que o jogo reconhece como decoracao (sem hitbox). 0 desativa o escaneamento (o filtro de seguranca continua ativo).",
+			"description": "A IA so recebe IDs que o jogo reconhece como decoracao (sem hitbox). 0 desativa o escaneamento.",
 			"default": 1000,
 			"min": 0,
 			"max": 3000,
@@ -50,7 +50,7 @@
 		"deco-hints": {
 			"type": "string",
 			"name": "Dicas de IDs (opcional)",
-			"description": "Texto livre ensinando a IA. Ex: 'IDs 1583-1590 sao pixel art; 503 e corrente; 15-17 sao circulos'.",
+			"description": "Texto livre ensinando a IA. Ex: 'IDs 1583-1590 sao pixel art; 503 e corrente'.",
 			"default": ""
 		},
 		"button-corner": {

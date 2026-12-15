@@ -1,0 +1,63 @@
+{
+	"geode": "4.6.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"version": "v1.0.0",
+	"id": "seunome.ai-decorator",
+	"name": "AI Decorator",
+	"developer": "Seu Nome",
+	"description": "IA que decora o seu level sozinha, do jeito que voce pedir.",
+	"tags": ["editor", "utility"],
+	"settings": {
+		"api-key": {
+			"type": "string",
+			"name": "Chave da API (Anthropic)",
+			"description": "Sua chave da API da Anthropic (console.anthropic.com). Fica salva so no seu PC/celular.",
+			"default": ""
+		},
+		"model": {
+			"type": "string",
+			"name": "Modelo",
+			"description": "Nome do modelo que sera usado.",
+			"default": "claude-sonnet-5-5"
+		},
+		"api-url": {
+			"type": "string",
+			"name": "URL da API",
+			"default": "https://api.anthropic.com/v1/messages"
+		},
+		"max-objects": {
+			"type": "int",
+			"name": "Maximo de objetos por pedido",
+			"default": 150,
+			"min": 10,
+			"max": 1000,
+			"control": { "input": true, "slider": true }
+		},
+		"scan-max-id": {
+			"type": "int",
+			"name": "Escanear IDs de decoracao ate",
+			"description": "A IA so recebe IDs que o jogo reconhece como decoracao (sem hitbox). 0 desativa o escaneamento (o filtro de seguranca continua ativo).",
+			"default": 1000,
+			"min": 0,
+			"max": 3000,
+			"control": { "input": true, "slider": true }
+		},
+		"deco-hints": {
+			"type": "string",
+			"name": "Dicas de IDs (opcional)",
+			"description": "Texto livre ensinando a IA. Ex: 'IDs 1583-1590 sao pixel art; 503 e corrente; 15-17 sao circulos'.",
+			"default": ""
+		},
+		"button-corner": {
+			"type": "string",
+			"name": "Canto do botao IA",
+			"default": "Superior direito",
+			"one-of": ["Superior direito", "Superior esquerdo", "Inferior direito", "Inferior esquerdo"]
+		}
+	}
+}
